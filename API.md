@@ -1,7 +1,7 @@
 ## Razorpay IFSC API Documentation
 
 API server that serves Razorpay's IFSC API.
-Current API Root is <https://ifsc-api.herokuapp.com/>
+API Root is <https://ifsc.razorpay.com/>
 
 ## Routes:
 
@@ -25,7 +25,7 @@ A sample response is:
 }
 ```
 
-URL: <https://ifsc-api.herokuapp.com/KARB0000001>
-You can see a permalink version of the request [here](http://hurl.eu/hurls/e1d4d8d04d804d72a7506009d19cab583b6549e6/192c7eda180f9537d47e0abe8f7b7c7fa4b419db)
+URL: <https://ifsc.razorpay.com/KARB0000001>
+You can see a permalink version of the request [here](http://hurl.eu/hurls/6793b43d7133fb7c95ebff712760421aeb2389f2/049f30f9cb9c05d3ae5b861d0d1b2ceff772231e)
 
 For an invalid IFSC code a 404 is returned.
