@@ -32,3 +32,4 @@ You can see a permalink version of the request [here](http://hurl.eu/hurls/6793b
 - For an invalid IFSC code a 404 is returned.
 - The contact field can either be a string or be `null`.
 - We currently do not send out MICR codes. 
+- The API supports CORS, so you make requests directly from the frontend
