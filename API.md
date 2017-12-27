@@ -34,3 +34,9 @@ You can see a permalink version of the request [here](http://hurl.eu/hurls/6793b
 - The contact field can either be a string or be `null`.
 - We currently do not send out MICR codes. 
 - The API supports CORS, so you make requests directly from the frontend
+
+## Field Summary
+
+| BANK | IFSC | BRANCH | ADDRESS | CONTACT | CITY | RTGS |
+| ---|---|---|---|---|---|---|
+| Bank Name | Branch IFSC | Branch Name | Branch Address | Branch Contact Details (if available) | City | (boolean) Whether branch supports RTGS|
