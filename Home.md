@@ -6,3 +6,7 @@ The API docs are available at [[API]]. Client documentation is below:
 
 - [[PHP Client]]
 - [[Node Client]]
+- [[Ruby Client]]
+- [[Elixir Client]]
+
+We also have a [[Release Guide]]
