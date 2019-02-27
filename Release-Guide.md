@@ -5,3 +5,117 @@ Hi there, just follow this guide step by step to do a new release for the razorp
 3. Commit this as `[release] x.y.z` and create a new Pull Request with this branch
 4. Wait for the build. Visit the `build` step on wercker for this commit and download the `artifacts.tar` file
 5. Extract the artifacts, and copy the `banks.json`, `sublet.json`
+
+While making a SDK release, make sure that you are on the correct tag.
+
+```sh
+git checkout $GIT_TAG
+```
+
+# NPM Release
+
+```sh
+npm publish
+npm notice 
+npm notice 📦  ifsc@1.3.3
+npm notice === Tarball Contents === 
+npm notice 997B    package.json                
+npm notice 1.6kB   CONTRIBUTING.md             
+npm notice 1.9MB   ifsc.txt                    
+npm notice 1.1kB   LICENSE.txt                 
+npm notice 74.9kB  rbi.csv                     
+npm notice 7.7kB   README.md                   
+npm notice 1.7MB   sheets.txt                  
+npm notice 1.7MB   website.txt                 
+npm notice 64.9kB  src/banknames.json          
+npm notice 287.6kB src/banks.json              
+npm notice 839.4kB src/IFSC.json               
+npm notice 1.5kB   src/node/index.js           
+npm notice 27.9kB  src/sublet.json             
+npm notice 590B    tests/node/client_test.js   
+npm notice 372B    tests/node/validator_test.js
+```
+
+
+## Rubygem Release
+```
+gem build ifsc.gemspec
+  Successfully built RubyGem
+  Name: ifsc
+  Version: 1.3.3
+  File: ifsc-1.3.3.gem
+gem push ifsc-1.3.3.gem
+Pushing gem to https://rubygems.org...
+Successfully registered gem: ifsc (1.3.3)
+```
+
+### PHP Release
+As soon as you push the git tag for a release, packagist should automatically pick it up and reflect it at https://packagist.org/packages/razorpay/ifsc
+
+### Docker Release
+
+The Docker Image for `razorpay/ifsc` is automatically released via a Git Tag on the ifsc-api repository.
+
+### Elixir Package
+
+```
+mix hex.publish
+
+Compiling 1 file (.ex)
+Building ifsc 1.3.3
+  Dependencies:
+    poison ~> 3.1 (app: poison)
+    httpoison ~> 1.2 (app: httpoison)
+    memoize ~> 1.2 (app: memoize)
+  App: ifsc
+  Name: ifsc
+  Files:
+    src/elixir/config/config.exs
+    src/elixir/lib/mix
+    src/elixir/lib/mix/tasks
+    src/elixir/lib/mix/tasks/copy_json.ex
+    src/elixir/lib/razorpay
+    src/elixir/lib/razorpay/ifsc
+    src/elixir/lib/razorpay/ifsc.ex
+    src/elixir/lib/razorpay/ifsc/data.ex
+    src/elixir/README.md
+    tests/elixir/ifsc_acceptance_test.exs
+    tests/elixir/ifsc_test.exs
+    tests/elixir/test_helper.exs
+    tests/validator_asserts.json
+    priv/ifsc-data
+    priv/ifsc-data/IFSC.json
+    priv/ifsc-data/banknames.json
+    priv/ifsc-data/banks.json
+    priv/ifsc-data/sublet.json
+    src/IFSC.json
+    src/banknames.json
+    src/banks.json
+    src/sublet.json
+    CONTRIBUTING.md
+    README.md
+    mix.exs
+  Description: A simple package by @razorpay to help you validate your IFSC codes. IFSC codes are bank codes within India
+  Version: 1.3.3
+  Build tools: mix
+  Licenses: MIT
+  Maintainers: Nihal Gonsalves <nihal@gonsalves.com>, Abhay Rana <contact@razorpay.com>
+  Links: 
+    GitHub: https://github.com/razorpay/ifsc
+    Website: https://ifsc.razorpay.com/
+  Elixir: ~> 1.5
+Before publishing, please read the Code of Conduct: https://hex.pm/policies/codeofconduct
+
+Publishing package to public repository hexpm.
+Proceed? [Yn] Y
+Building docs...
+Docs successfully generated.
+View them at "doc/index.html".
+Local password: 
+Publishing package...
+[#########################] 100%
+Package published to https://hex.pm/packages/ifsc/1.3.3 (7d278d119d7c184e22b98385075a4134de0722a2895c53a81482a0f7668db4d0)
+Publishing docs...
+[#########################] 100%
+Docs published to https://hexdocs.pm/ifsc/1.3.3
+```
