@@ -6,13 +6,15 @@ Hi there, just follow this guide step by step to do a new release for the razorp
 4. Wait for the build. Visit the `build` step on wercker for this commit and download the `artifacts.tar` file
 5. Extract the artifacts, and copy the `banks.json`, `sublet.json`
 
+# SDK Releases
+
 While making a SDK release, make sure that you are on the correct tag.
 
 ```sh
 git checkout $GIT_TAG
 ```
 
-# NPM Release
+## NPM Release
 
 ```sh
 npm publish
@@ -49,14 +51,14 @@ Pushing gem to https://rubygems.org...
 Successfully registered gem: ifsc (1.3.3)
 ```
 
-### PHP Release
+## PHP Release
 As soon as you push the git tag for a release, packagist should automatically pick it up and reflect it at https://packagist.org/packages/razorpay/ifsc
 
-### Docker Release
+## Docker Release
 
 The Docker Image for `razorpay/ifsc` is automatically released via a Git Tag on the ifsc-api repository.
 
-### Elixir Package
+## Elixir Package
 
 ```
 mix hex.publish
