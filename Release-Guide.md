@@ -6,6 +6,12 @@ Hi there, just follow this guide step by step to do a new release for the razorp
 4. Wait for the build. Visit the `build` step on wercker for this commit and download the `artifacts.tar` file
 5. Extract the artifacts, and copy the `banks.json`, `sublet.json`
 
+# GitHub Release
+
+Once the PR is merged, create a release via GitHub on the latest tag: https://github.com/razorpay/ifsc/releases/new
+
+Take any previous release from GitHub for the list of files to upload. Go to wercker for the build on the tag. It has a release pipeline which will give you a pre-made RELEASE markdown file that you can use. Modify it accordingly before creating the release.
+
 # SDK Releases
 
 While making a SDK release, make sure that you are on the correct tag.
