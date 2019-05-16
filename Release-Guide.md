@@ -23,7 +23,9 @@ git checkout $GIT_TAG
 ## NPM Release
 
 ```sh
-npm publish
+npm publish --dry-run
+
+# Ensure there are no extra files. If there are, add them to `.npmignore`
 npm notice 
 npm notice 📦  ifsc@1.3.3
 npm notice === Tarball Contents === 
