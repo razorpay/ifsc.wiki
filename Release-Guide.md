@@ -68,6 +68,91 @@ The Docker Image for `razorpay/ifsc` is automatically released via a Git Tag on 
 
 ## Elixir Package
 
+First do a dry run:
+
+```
+mix  hex.publish --dry-run
+===> Compiling idna
+==> poison
+Compiling 4 files (.ex)
+Generated poison app
+==> ssl_verify_fun
+Compiling 7 files (.erl)
+Generated ssl_verify_fun app
+===> Compiling certifi
+===> Compiling hackney
+==> earmark
+Compiling 1 file (.yrl)
+Compiling 2 files (.xrl)
+Compiling 3 files (.erl)
+Compiling 25 files (.ex)
+Generated earmark app
+==> httpoison
+Compiling 3 files (.ex)
+Generated httpoison app
+==> makeup_elixir
+Compiling 4 files (.ex)
+Generated makeup_elixir app
+==> ex_doc
+Compiling 18 files (.ex)
+Generated ex_doc app
+==> memoize
+Compiling 6 files (.ex)
+Generated memoize app
+==> ifsc
+Compiling 3 files (.ex)
+Generated ifsc app
+Building ifsc 1.4.4
+  Dependencies:
+    poison ~> 4.0 (app: poison)
+    httpoison ~> 1.2 (app: httpoison)
+    memoize ~> 1.2 (app: memoize)
+  App: ifsc
+  Name: ifsc
+  Files:
+    src/elixir/config/config.exs
+    src/elixir/lib/mix
+    src/elixir/lib/mix/tasks
+    src/elixir/lib/mix/tasks/copy_json.ex
+    src/elixir/lib/razorpay
+    src/elixir/lib/razorpay/ifsc
+    src/elixir/lib/razorpay/ifsc/data.ex
+    src/elixir/lib/razorpay/ifsc.ex
+    src/elixir/README.md
+    tests/elixir/ifsc_acceptance_test.exs
+    tests/elixir/ifsc_test.exs
+    tests/elixir/test_helper.exs
+    tests/validator_asserts.json
+    priv/ifsc-data
+    priv/ifsc-data/banknames.json
+    priv/ifsc-data/sublet.json
+    priv/ifsc-data/banks.json
+    priv/ifsc-data/IFSC.json
+    src/IFSC-list.json
+    src/IFSC.json
+    src/banknames.json
+    src/banks.json
+    src/custom-sublets.json
+    src/sublet.json
+    CHANGELOG.md
+    CONTRIBUTING.md
+    README.md
+    mix.exs
+  Version: 1.4.4
+  Build tools: mix
+  Description: A simple package by @razorpay to help you validate your IFSC codes. IFSC codes are bank codes within India
+  Licenses: MIT
+  Links: 
+    GitHub: https://github.com/razorpay/ifsc
+    Website: https://ifsc.razorpay.com/
+  Elixir: ~> 1.5
+Before publishing, please read the Code of Conduct: https://hex.pm/policies/codeofconduct
+
+Publishing package to public repository hexpm.
+Proceed? [Yn] 
+
+```
+
 ```
 mix hex.publish
 
