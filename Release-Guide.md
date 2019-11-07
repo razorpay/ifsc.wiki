@@ -54,6 +54,29 @@ gem build ifsc.gemspec
   Name: ifsc
   Version: 1.3.3
   File: ifsc-1.3.3.gem
+
+# See this for an explanation
+# https://stackoverflow.com/a/43298099
+tar --to-stdout -xf "ifsc-1.3.3.gem" data.tar.gz | tar -zt
+
+CHANGELOG.md
+CONTRIBUTING.md
+Gemfile
+README.md
+ifsc.gemspec
+src/IFSC.json
+src/banknames.json
+src/banks.json
+src/custom-sublets.json
+src/ruby/bank.rb
+src/ruby/ifsc.rb
+src/sublet.json
+tests/ruby/ifsc_spec.rb
+tests/ruby/validate_spec.rb
+tests/validator_asserts.json
+
+# Validate the above, and then run the push command:
+
 gem push ifsc-1.3.3.gem
 Pushing gem to https://rubygems.org...
 Successfully registered gem: ifsc (1.3.3)
