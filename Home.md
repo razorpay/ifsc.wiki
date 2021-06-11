@@ -8,5 +8,6 @@ The API docs are available at [[API]]. Client documentation is below:
 - [[Node Client]]
 - [[Ruby Client]]
 - [[Elixir Client]]
+- [[FAQ]]
 
 We also have a [[Release Guide]] and a [[Known Users]] list.
