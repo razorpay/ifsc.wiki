@@ -7,6 +7,9 @@
 
 - [Merger Mapping](https://github.com/razorpay/ifsc/releases/download/1.5.7/corp-ubin.csv)
 
+## State Bank of Hyderabad merges with State Bank of India
+- [Official Mapping](https://www.onlinesbi.com/nri/remittances/sbinri_merged_bran_swfcode.html)
+
 ## Other mergers
 
 These aren't that relevant:
