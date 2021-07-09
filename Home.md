@@ -13,3 +13,4 @@ The API docs are available at [[API]]. Client documentation is below:
 We also have a [[Release Guide]] and a [[Known Users]] list. The Wiki also has some additional pages to keep track of related data:
 
 - [[Bank Transfer Holidays]]
+- [[List of Bank Mergers and Closures]]
