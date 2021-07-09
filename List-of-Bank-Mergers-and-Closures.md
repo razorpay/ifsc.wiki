@@ -7,5 +7,8 @@
 
 - [Merger Mapping](https://github.com/razorpay/ifsc/releases/download/1.5.7/corp-ubin.csv)
 
-## Madhya Bihar Gramin Bank and Bihar Gramin Bank merged to form
-Dakshin Bihar Gramin Bank.
+## Other mergers
+
+These aren't that relevant:
+
+- Madhya Bihar Gramin Bank and Bihar Gramin Bank merged to form Dakshin Bihar Gramin Bank.
