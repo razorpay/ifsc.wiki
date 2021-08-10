@@ -5,6 +5,10 @@ Hi there, just follow this guide step by step to do a new release for the razorp
 3. Commit this as `[release] x.y.z` and create a new Pull Request with this branch
 4. Wait for the build. Visit the `build` step on wercker for this commit and download the `artifacts.tar` file
 5. Extract the artifacts, and copy the `banks.json`, `sublet.json` and `IFSC.json`
+6. Commit these back, and check the tests. If something is failing, you might need to edit the constants or banknames.json files.
+7. Copy the release.md file, and use that as description for the PR.
+8. Remember to update CHANGELOG.md
+9. Review and merge the PR.
 
 # GitHub Release
 
