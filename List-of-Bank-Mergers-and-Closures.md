@@ -1,18 +1,11 @@
-## Oriental Bank of Commerce merges with Punjab National Bank
-
-- [Merger Mapping](https://github.com/razorpay/ifsc/releases/download/1.5.7/PUNB-ORBC-merger.csv)
-- [Official Merger Mapping](https://www.pnbindia.in/downloadprocess.aspx?fid=DvzCP/ygT+3lBA/NN4RdAw==)
-
-## Syndicate Bank merges with Canara Bank
-
-## Andhra Bank merges with Union Bank of India
-
-## Corporation Bank merges with Union Bank of India
-
-- [Merger Mapping](https://github.com/razorpay/ifsc/releases/download/1.5.7/corp-ubin.csv)
-
-## State Bank of Hyderabad merges with State Bank of India
-- [Official Mapping](https://www.onlinesbi.com/nri/remittances/sbinri_merged_bran_swfcode.html)
+| Acquirer             | Target                           | Official Links                                                                                                        | CSV Link                                                                                              |
+|----------------------|----------------------------------|-----------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------|
+| Punjab National Bank | Oriental Bank of Commerce        | [PUNB-ORBC-merger.pdf](https://www.pnbindia.in/downloadprocess.aspx?fid=DvzCP/ygT+3lBA/NN4RdAw==)                     | [PUNB-ORBC-merger.csv](https://github.com/razorpay/ifsc/releases/download/1.5.7/PUNB-ORBC-merger.csv) |
+| Canara Bank          | Syndicate Bank                   |                                                                                                                       |                                                                                                       |
+| Union Bank of India  | Andhra Bank                      |                                                                                                                       |                                                                                                       |
+| Union Bank of India  | Corporation Bank                 |                                                                                                                       | [CORP-UBIN.csv](https://github.com/razorpay/ifsc/releases/download/1.5.7/corp-ubin.csv)               |
+| State Bank of India  | State Bank of Hyderabad          | [BIC Code Mapping](https://sbi.co.in/documents/16012/263663/sbinri_merged_bran_swfcodet.xlsx)                         |                                                                                                       |
+| State Bank of India  | State Bank of Bikaner and Jaipur | [e-SBBJ NEW IFSC DETAILS_09052017.xls](https://sbi.co.in/documents/16012/263663/e-SBBJ+NEW+IFSC+DETAILS_09052017.xls) |                                                                                                       |
 
 ## Other mergers
 
