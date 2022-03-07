@@ -1,6 +1,17 @@
 ## The API says an IFSC code is invalid while my bank says it is correct. 
 
-We maintain parity with the [RBI Excel Sheets](https://www.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=2009). Sometimes, it takes us upto a week to publish a new release once RBI puts it on their site. If the "RBI Update Date" on [the latest release](https://github.com/razorpay/ifsc/releases/latest) matches what is on the RBI website, it is a bug - please [create a new issue](https://github.com/razorpay/ifsc/issues/new)
+We maintain parity with the [RBI Excel Sheets](https://www.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=2009). Sometimes, it takes us upto a week to publish a new release once RBI puts it on their site. Please validate whether the IFSC is correct on the following places:
+
+- [RBI's Combined NEFT data](https://rbidocs.rbi.org.in/rdocs/content/docs/68774.xlsx)
+- [Specific NEFT data for that bank](https://www.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=2009) published by RBI
+- Branch Locator on the Bank's website. Here's some of them: [SBI](https://www.sbi.co.in/web/home/locator/branch), [IDFC](https://www.idfcfirstbank.com/support/branches), [HDFC](https://www.hdfc.com/branch-locator), [PNB](https://www.pnbindia.in/LocateUS.aspx?parmtype=Branch). Usually searching for "BANKNAME branch locator" should get you a link.
+- [RBI also has a search for for IFSC details](https://www.rbi.org.in/Scripts/IFSCMICRDetails.aspx) that needs the branch name.
+
+Please do not use random websites on the internet as source for a IFSC being correct. Not every website on the internet is accurately updated (like we try to), and most of them just ignore old IFSCs that were deleted. See [results for LAVB0000126](https://duckduckgo.com/?q=LAVB0000126) as an example - the bank no longer considers any `LAVB0` IFSCs as valid, but many websites on the internet report them as correct still.
+
+If you've validated a IFSC as being correct on atleast one of the above official links, and it is not showing up on `ifsc.razorpay.com`, please [create an issue on GitHub](https://github.com/razorpay/ifsc/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc) or post details on `#tech_ifsc` on the Razorpay Slack (if you have access).
+
+Note that RBI updates the data on a somewhat-regular schedule, and our updates are slightly behind those. As such there might be a small delay, and the IFSC you have caught might be getting updated in the next release.
 
 ## What happens to merged banks?
 
