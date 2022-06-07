@@ -13,12 +13,13 @@ If you've validated a IFSC as being correct on atleast one of the above official
 
 Note that RBI updates the data on a somewhat-regular schedule, and our updates are slightly behind those. As such there might be a small delay, and the IFSC you have caught might be getting updated in the next release.
 
+If the bank in question was merged, an IFSC mapping may be available, see below.
+
 ## What happens to merged banks?
 
 Merged banks typically have a grace period (usually around 3 months) during which old IFSCs are honoured. We publish a merger sheet (if possible) to help map older IFSCs to new ones that can be used to migrate your data. Here are previous migration mapping spreadsheets:
 
-- [PNB / Oriental Bank of Commerce](https://github.com/razorpay/ifsc/releases/download/1.5.7/PUNB-ORBC-merger.csv)
-- [Corporation Bank / Union Bank of India](https://github.com/razorpay/ifsc/releases/download/1.5.7/corp-ubin.csv)
+- [Bank Mergers and Closures](https://github.com/razorpay/ifsc/wiki/List-of-Bank-Mergers-and-Closures)
 
 ## Why are all the packages in a single repo?
 
