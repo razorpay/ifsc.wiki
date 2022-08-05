@@ -32,11 +32,11 @@ You can see a permalink version of the request [here](http://hurl.eu/hurls/6793b
 
 - For an invalid IFSC code a 404 is returned.
 - The contact field can either be a string or be `null`.
-- We currently do not send out MICR codes. 
+- The MICR/SWIFT code can either be a string or `null`
 - The API supports CORS, so you make requests directly from the frontend
 
 ## Field Summary
 
-| BANK | IFSC | BRANCH | ADDRESS | CONTACT | CITY | RTGS |
-| ---|---|---|---|---|---|---|
-| Bank Name | Branch IFSC | Branch Name | Branch Address | Branch Contact Details (if available) | City | (boolean) Whether branch supports RTGS|
+| BANK | IFSC | BRANCH | ADDRESS | CONTACT | CITY | RTGS | MICR | UPI | NEFT | IMPS
+| ---|---|---|---|---|---|---|---|---|---|---|
+| Bank Name | Branch IFSC | Branch Name | Branch Address | Branch Contact Details (if available) | City | (boolean) Whether branch supports RTGS| MICR Code for the Branch (nullable) | UPI enabled (bool) | NEFT enabled (bool) | IMPS enabled (bool)
