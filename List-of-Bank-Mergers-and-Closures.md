@@ -7,7 +7,8 @@
 | Union Bank of India  | Corporation Bank                 |                                                                                                                       | [CORP-UBIN.csv](https://github.com/razorpay/ifsc/releases/download/1.5.7/corp-ubin.csv)               |
 | State Bank of India  | State Bank of Hyderabad          | [BIC Code Mapping](https://sbi.co.in/documents/16012/263663/sbinri_merged_bran_swfcodet.xlsx)                         |                                                                                                       |
 | State Bank of India  | State Bank of Bikaner and Jaipur | [e-SBBJ NEW IFSC DETAILS_09052017.xls](https://sbi.co.in/documents/16012/263663/e-SBBJ+NEW+IFSC+DETAILS_09052017.xls) |                                                                                                       |
-| Development Bank of Singapore | Laxmi Vilas Bank| [Laxmi Villas Bank Website](https://www.lvbank.com/view-new-ifsc-details.aspx) | [LAVB-DBSS.csv (only mapping)](https://github.com/razorpay/ifsc/releases/download/v2.0.5/LAVB-DBSS.csv) [LAVB-DBSS.csv with Branch Details](https://github.com/razorpay/ifsc/releases/download/v2.0.6/LAVB-DBSS.csv)| 
+| Development Bank of Singapore | Laxmi Vilas Bank| [Laxmi Villas Bank Website](https://www.lvbank.com/view-new-ifsc-details.aspx) | [LAVB-DBSS.csv (only mapping)](https://github.com/razorpay/ifsc/releases/download/v2.0.5/LAVB-DBSS.csv) [LAVB-DBSS.csv with Branch Details](https://github.com/razorpay/ifsc/releases/download/v2.0.6/LAVB-DBSS.csv)|\
+| Indian Bank | Allahabad Bank | [Amalgamation Update](https://indianbank.in/departments/updates-on-amalgamation/#!), [Official Mappings](https://indianbank.in/departments/new-ifsc-micr-branch-codes/#!)
 
 ## Other mergers
 
