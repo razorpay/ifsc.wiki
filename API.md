@@ -33,8 +33,7 @@ A sample response is:
 }
 ```
 
-URL: <https://ifsc.razorpay.com/YESB0DNB002>
-You can see a permalink version of the request [here](http://hurl.eu/hurls/6793b43d7133fb7c95ebff712760421aeb2389f2/abf274cb03dd165abf2816504fb9625274b87e4c)
+URL: <https://ifsc.razorpay.com/YESB0DNB002>.
 
 ### Notes
 
@@ -44,7 +43,7 @@ You can see a permalink version of the request [here](http://hurl.eu/hurls/6793b
 - The API supports CORS, so you make requests directly from the frontend
 - The RTGS/NEFT enablement is based on the IFSC's inclusion in RBI's NEFT/RTGS datasets
 - The IMPS flag is enabled for all IFSCs by default, unless known otherwise (such as [in the case of RBI Bank](https://github.com/razorpay/ifsc/blob/master/src/patches/ifsc/no-imps-for-rbi.yml))
-- The `BANK` and `BANKCODE` fields are based on sublet branches, and may not necessarily match the bank name that you were expecting.
+- The `BANK` and `BANKCODE` fields are based on sublet branches, and may not necessarily match the bank name that you were expecting. For eg, since `YESB0DNB002` is used by `Delhi Nagrik Sehkari Bank`, we return `DENS` as the bank code (and not `YESB`).  
 - The UPI field is based on NPCI's UPI Live Member list.
 
 ## Field Summary
