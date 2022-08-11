@@ -1,5 +1,7 @@
 This page documents important events and datasets that impact IFSC changes in India.
 
+## Large Mergers/Acquisitions
+
 Acquirer| Target| Official Links | CSV Link
 --------|-------|----------------|---------
 Punjab National Bank | Oriental Bank of Commerce| [PUNB-ORBC-merger.pdf][1] | [ORBC-PUNB.csv][2]
@@ -15,9 +17,14 @@ Indian Bank | Allahabad Bank | [Notice][9], [Lookup][10], [Mapping-1][21], [Mapp
 
 - Jijau Bank switched from `SRCB0JCB` prefix to `IBKL0JCB` in June 2022.
 
-## Other mergers
+## Minor Mergers
 
 - Madhya Bihar Gramin Bank and Bihar Gramin Bank merged to form Dakshin Bihar Gramin Bank.
+
+## Shutdowns
+
+- IMPS, NEFT, and RTGS disabled for Sahebrao Deshmukh Co-operative Bank as per [RBI directions](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=54006) - July 20222 (Impacted IFSC: `SAHE0*`)
+- [RBI cancels the licence of Rupee Co-operative Bank Ltd, Pune](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=54189), August 2022
 
 [1]: https://www.pnbindia.in/downloadprocess.aspx?fid=DvzCP/ygT+3lBA/NN4RdAw==
 [2]: https://github.com/razorpay/ifsc/releases/download/1.5.7/PUNB-ORBC-merger.csv
