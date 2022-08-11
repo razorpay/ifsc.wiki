@@ -2,7 +2,7 @@ Acquirer| Target| Official Links | CSV Link
 --------|-------|----------------|---------
 Punjab National Bank | Oriental Bank of Commerce| [PUNB-ORBC-merger.pdf][1] | [PUNB-ORBC-merger.csv][2]
 Punjab National Bank | United Bank of India
-Canara Bank          | Syndicate Bank
+Canara Bank          | Syndicate Bank | [Lookup](https://canarabank.com/IFSC.html), [FAQ-1][13], [FAQ-2][14]
 Union Bank of India  | Andhra Bank | [Notice][11], [Mapping][12]
 Union Bank of India  | Corporation Bank| [CORP-UBIN.csv][3]
 State Bank of India  | State Bank of Hyderabad| [BIC Code Mapping][4]
@@ -28,3 +28,5 @@ These aren't that relevant:
 [10]: https://indianbank.in/departments/new-ifsc-micr-branch-codes/#!
 [11]: https://www.unionbankofindia.co.in/pdf/newspaper-publication-amalgmation-notice.pdf
 [12]: https://icmt.unionbankofindia.co.in/microwebsitecustomer/pdf/IFSC%20Code_eAB1.pdf
+[13]: https://canarabank.com/UPLOAD/NewsImage/IOB73299Customer-FAQs-on-IT-Amalgamation.pdf "FREQUENTLY ASKED QUESTIONS BY E-SYNDICATE CUSTOMERS ON ACCOUNT OF MIGRATION "
+[14]: https://canarabank.com/media/19249/faqs-amalgamation.pdf "Amalgamation of Syndicate Bank into Canara Bank FAQ"
