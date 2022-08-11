@@ -3,8 +3,8 @@ Acquirer| Target| Official Links | CSV Link
 Punjab National Bank | Oriental Bank of Commerce| [PUNB-ORBC-merger.pdf][1] | [ORBC-PUNB.csv][2]
 Punjab National Bank | United Bank of India | [Mapping][17] | [UTBI-PUNB.csv][18]
 Canara Bank          | Syndicate Bank | [Lookup](https://canarabank.com/IFSC.html), [FAQ-1][13], [FAQ-2][14] | [SYNB-CNRB.csv][16]
-Union Bank of India  | Andhra Bank | [Notice][11], [Mapping][12] | [ANDB-UBIN.csv][15]
-Union Bank of India  | Corporation Bank| [CORP-UBIN.csv][3]
+Union Bank of India  | Andhra Bank | [Notice][11], [Mapping][12]| [ANDB-UBIN.csv][15]
+Union Bank of India  | Corporation Bank| [Mapping][19], [Announcement][20] | [CORP-UBIN.csv][3]
 State Bank of India  | State Bank of Hyderabad| [BIC Code Mapping][4]
 State Bank of India  | State Bank of Bikaner and Jaipur | [e-SBBJ NEW IFSC DETAILS_09052017.xls][5]
 Development Bank of Singapore | Laxmi Vilas Bank| [Laxmi Villas Bank Website][6] | [LAVB-DBSS-1.csv][7] [LAVB-DBSS-2.csv][8]
@@ -34,3 +34,5 @@ These aren't that relevant:
 [16]: https://github.com/razorpay/ifsc/files/9307335/SYNB-CNRB.csv
 [17]: https://www.pnbindia.in/downloadprocess.aspx?fid=8dvm/Lo2L15cQp3DtJJIlA==
 [18]: https://github.com/razorpay/ifsc/files/9307422/UTBI-PUNB.csv
+[19]: https://icmt.unionbankofindia.co.in/microwebsitecustomer/pdf/e-CB%20all%20Migrated%20Branch%20list_Final_IFSC.pdf
+[20]: https://icmt.unionbankofindia.co.in/microwebsitecustomer/
