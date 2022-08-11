@@ -1,3 +1,5 @@
+This page documents important events and datasets that impact IFSC changes in India.
+
 Acquirer| Target| Official Links | CSV Link
 --------|-------|----------------|---------
 Punjab National Bank | Oriental Bank of Commerce| [PUNB-ORBC-merger.pdf][1] | [ORBC-PUNB.csv][2]
@@ -9,9 +11,11 @@ State Bank of India  | State Bank of Hyderabad, State Bank of Bikaner and Jaipur
 Development Bank of Singapore | Laxmi Vilas Bank| [Laxmi Villas Bank Website][6] | [LAVB-DBSS-1.csv][7] [LAVB-DBSS-2.csv][8]
 Indian Bank | Allahabad Bank | [Notice][9], [Lookup][10], [Mapping-1][21], [Mapping-2][22]
 
-## Other mergers
+## Prefix Changes
 
-These aren't that relevant:
+- Jijau Bank switched from `SRCB0JCB` prefix to `IBKL0JCB` in June 2022.
+
+## Other mergers
 
 - Madhya Bihar Gramin Bank and Bihar Gramin Bank merged to form Dakshin Bihar Gramin Bank.
 
