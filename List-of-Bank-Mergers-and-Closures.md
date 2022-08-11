@@ -1,7 +1,7 @@
 Acquirer| Target| Official Links | CSV Link
 --------|-------|----------------|---------
 Punjab National Bank | Oriental Bank of Commerce| [PUNB-ORBC-merger.pdf][1] | [ORBC-PUNB.csv][2]
-Punjab National Bank | United Bank of India
+Punjab National Bank | United Bank of India | [Mapping][17]
 Canara Bank          | Syndicate Bank | [Lookup](https://canarabank.com/IFSC.html), [FAQ-1][13], [FAQ-2][14] | [SYNB-CNRB.csv][16]
 Union Bank of India  | Andhra Bank | [Notice][11], [Mapping][12] | [ANDB-UBIN.csv][15]
 Union Bank of India  | Corporation Bank| [CORP-UBIN.csv][3]
@@ -32,3 +32,4 @@ These aren't that relevant:
 [14]: https://canarabank.com/media/19249/faqs-amalgamation.pdf "Amalgamation of Syndicate Bank into Canara Bank FAQ"
 [15]: https://github.com/razorpay/ifsc/files/9307332/ANDB-UBIN.csv
 [16]: https://github.com/razorpay/ifsc/files/9307335/SYNB-CNRB.csv
+[17]: https://www.pnbindia.in/downloadprocess.aspx?fid=8dvm/Lo2L15cQp3DtJJIlA==
