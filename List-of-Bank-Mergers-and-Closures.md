@@ -5,8 +5,7 @@ Punjab National Bank | United Bank of India | [Mapping][17] | [UTBI-PUNB.csv][18
 Canara Bank          | Syndicate Bank | [Lookup](https://canarabank.com/IFSC.html), [FAQ-1][13], [FAQ-2][14] | [SYNB-CNRB.csv][16]
 Union Bank of India  | Andhra Bank | [Notice][11], [Mapping][12]| [ANDB-UBIN.csv][15]
 Union Bank of India  | Corporation Bank| [Mapping][19], [Announcement][20] | [CORP-UBIN.csv][3]
-State Bank of India  | State Bank of Hyderabad| [BIC Code Mapping][4]
-State Bank of India  | State Bank of Bikaner and Jaipur | [e-SBBJ NEW IFSC DETAILS_09052017.xls][5]
+State Bank of India  | State Bank of Hyderabad, State Bank of Bikaner and Jaipur, State Bank of Mysore, State Bank of Patiala, State Bank Of Travancore | [Mapping][4], [e-SBBJ NEW IFSC DETAILS_09052017.xls][5]
 Development Bank of Singapore | Laxmi Vilas Bank| [Laxmi Villas Bank Website][6] | [LAVB-DBSS-1.csv][7] [LAVB-DBSS-2.csv][8]
 Indian Bank | Allahabad Bank | [Amalgamation Update][9], [Official Mappings][10]
 
