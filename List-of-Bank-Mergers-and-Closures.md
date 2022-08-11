@@ -1,6 +1,6 @@
 Acquirer| Target| Official Links | CSV Link
 --------|-------|----------------|---------
-Punjab National Bank | Oriental Bank of Commerce| [PUNB-ORBC-merger.pdf][1] | [PUNB-ORBC-merger.csv][2]
+Punjab National Bank | Oriental Bank of Commerce| [PUNB-ORBC-merger.pdf][1] | [PUNB-ORBC.csv][2]
 Punjab National Bank | United Bank of India
 Canara Bank          | Syndicate Bank | [Lookup](https://canarabank.com/IFSC.html), [FAQ-1][13], [FAQ-2][14] | [SYNB-CNRB.csv][16]
 Union Bank of India  | Andhra Bank | [Notice][11], [Mapping][12] | [ANDB-UBIN.csv][15]
