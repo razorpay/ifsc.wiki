@@ -7,7 +7,7 @@ Union Bank of India  | Andhra Bank | [Notice][11], [Mapping][12]| [ANDB-UBIN.csv
 Union Bank of India  | Corporation Bank| [Mapping][19], [Announcement][20] | [CORP-UBIN.csv][3]
 State Bank of India  | State Bank of Hyderabad, State Bank of Bikaner and Jaipur, State Bank of Mysore, State Bank of Patiala, State Bank Of Travancore | [Mapping][4], [e-SBBJ NEW IFSC DETAILS_09052017.xls][5]
 Development Bank of Singapore | Laxmi Vilas Bank| [Laxmi Villas Bank Website][6] | [LAVB-DBSS-1.csv][7] [LAVB-DBSS-2.csv][8]
-Indian Bank | Allahabad Bank | [Notice][9], [Lookup][10], [Mapping-1][21], [Mapping-2][https://indianbank.in/wp-content/uploads/2021/02/Statewise-compressed.pdf][22]
+Indian Bank | Allahabad Bank | [Notice][9], [Lookup][10], [Mapping-1][21], [Mapping-2][22]
 
 ## Other mergers
 
