@@ -3,7 +3,7 @@ Acquirer| Target| Official Links | CSV Link
 Punjab National Bank | Oriental Bank of Commerce| [PUNB-ORBC-merger.pdf][1] | [PUNB-ORBC-merger.csv][2]
 Punjab National Bank | United Bank of India
 Canara Bank          | Syndicate Bank
-Union Bank of India  | Andhra Bank
+Union Bank of India  | Andhra Bank | [Notice][11], [Mapping][12]
 Union Bank of India  | Corporation Bank| [CORP-UBIN.csv][3]
 State Bank of India  | State Bank of Hyderabad| [BIC Code Mapping][4]
 State Bank of India  | State Bank of Bikaner and Jaipur | [e-SBBJ NEW IFSC DETAILS_09052017.xls][5]
@@ -26,3 +26,5 @@ These aren't that relevant:
 [8]: https://github.com/razorpay/ifsc/releases/download/v2.0.6/LAVB-DBSS.csv "with Branch Details"
 [9]: https://indianbank.in/departments/updates-on-amalgamation/#!
 [10]: https://indianbank.in/departments/new-ifsc-micr-branch-codes/#!
+[11]: https://www.unionbankofindia.co.in/pdf/newspaper-publication-amalgmation-notice.pdf
+[12]: https://icmt.unionbankofindia.co.in/microwebsitecustomer/pdf/IFSC%20Code_eAB1.pdf
