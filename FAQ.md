@@ -31,9 +31,9 @@ This is an experimental decision to see how far we can go along before we need t
 
 ## What is a sublet branch?
 
-Lots of small banks don't get their own IFSC code and instead rent one single IFSC code from a large bank to run their entire NEFT/IMPS/RTGS transactions. We maintain a list at [sublet.json](https://github.com/razorpay/ifsc/blob/master/src/sublet.json).
+Lots of small banks don't get their own IFSC code and instead rent one single IFSC code from a large bank to run their entire NEFT/IMPS/RTGS transactions. We maintain a list at [sublet.json](https://github.com/razorpay/ifsc/blob/master/src/sublet.json) (auto-generated) and [custom-sublets.json](https://github.com/razorpay/ifsc/blob/master/src/sublet.json)
 
-## [1385 banks!](https://github.com/razorpay/ifsc/blob/master/src/banknames.json). I didn't know there were so many.
+## [1500 banks!](https://github.com/razorpay/ifsc/blob/master/src/banknames.json). I didn't know there were so many.
 
 Neither did we till we started. Lots of banks in this list are Co-operative banks with very little to show. The ones that have their bank code ending in `X` are usually out of the ambit of online banking, unless they get a sublet IFSC code (See above).
 
