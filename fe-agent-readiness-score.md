@@ -6,37 +6,37 @@ _Last scored: 2026-05-05_
 
 ## Score Summary
 
-| Pillar           | Score | /Max     | %     | Band          |
-| ---------------- | ----- | -------- | ----- | ------------- |
-| Context          | 0     | /40      | 0.0%  | Not Ready     |
-| Codebase Quality | 0     | /40      | 0.0%  | Not Ready     |
-| Testing          | 5     | /40      | 12.5% | Needs Work    |
+| Pillar           | Score | /Max     | %        | Band          |
+|------------------|-------|----------|----------|---------------|
+| Context          | 0     | /40      | 0.0%     | Not Ready     |
+| Codebase Quality | 0     | /40      | 0.0%     | Not Ready     |
+| Testing          | 5     | /40      | 12.5%    | Needs Work    |
 | **Aggregate**    | **5** | **/120** | **4.2%** | **Not Ready** |
 
 ## Sub-criterion Breakdown
 
-| #   | Sub-criterion         | Score | Max  | Key Evidence |
-| --- | --------------------- | ----- | ---- | ------------ |
-| C1  | AGENTS.md & CLAUDE.md | 0     | /20  | Neither `AGENTS.md` nor `CLAUDE.md` exists at repo root. Run `/fe-agent-ready:init` to generate these files with agent context. |
-| C2  | Skills                | 0     | /20  | No `.agents/skills/` or `.claude/skills/` directories exist. Run `/fe-agent-ready:init` to scaffold `devstack`, `ui-review`, and `code-security` skills. |
-| Q1  | Agentic Reviews       | 0     | /20  | No `rcore-integration.yml`, no devstack auto-deploy workflow, no `ai_pr_reviewer_config.toml`. Onboard the repo to Slash PR Reviewer for automated AI code review. |
-| Q2  | Navigation Guidelines | 0     | /5   | No CLAUDE.md, AGENTS.md, or skill files to read. Run `/fe-agent-ready:init` to add structure/architecture guidance. |
-| Q3  | Blade Coverage        | 0     | /15  | PostHog MCP not installed; `razorpay/ifsc` is not a frontend consumer project and is not in the Blade coverage domain map. |
-| T1  | UT Coverage           | 5     | /20  | Tests exist (`tests/node/`, `tests/php/`, `tests/ruby/`). No coverage threshold or coverage report found — no jest/vitest config, no SonarQube setup. Add coverage reporting to CI to get a percentage. |
-| T2  | E2E Coverage          | 0     | /20  | No Cypress or Playwright config, no `e2e/` directory. `razorpay/ifsc` is a multi-language library — no frontend flows to test. |
+| #  | Sub-criterion         | Score | Max | Key Evidence |
+|----|-----------------------|-------|-----|--------------|
+| C1 | AGENTS.md & CLAUDE.md | 0     | /20 | Neither `AGENTS.md` nor `CLAUDE.md` exists at repo root. Run `/fe-agent-ready:init` to generate these files with runnable command hints. |
+| C2 | Skills                | 0     | /20 | No `.agents/skills/` or `.claude/skills/` directories. No valid skills found. Run `/fe-agent-ready:init` to scaffold `devstack`, `ui-review`, and `code-security` skills. |
+| Q1 | Agentic Reviews       | 0     | /20 | No `rcore-integration.yml`, no devstack auto-deploy workflow, no `ai_pr_reviewer_config.toml`. Onboard repo to Slash PR Reviewer to get automated PR reviews. |
+| Q2 | Navigation Guidelines | 0     | /5  | No CLAUDE.md, AGENTS.md, or skill files present — nowhere to add codebase navigation guidance. Run `/fe-agent-ready:init` to create these files first. |
+| Q3 | Blade Coverage        | 0     | /15 | `razorpay/ifsc` is a multi-language validation library — not in the Blade consumer projects map and `@razorpay/blade` is not a dependency. Not applicable. |
+| T1 | UT Coverage           | 5     | /20 | Tests exist (`tests/node/bank_test.js`, `client_test.js`, `validator_test.js`). No coverage tooling (jest/vitest/nyc) found — coverage % unknown. Add a coverage reporter (e.g. `nyc` or `c8`) to measure and enforce thresholds. |
+| T2 | E2E Coverage          | 0     | /20 | No E2E setup found (no cypress/playwright config, no `e2e/` directory). This is a library with no frontend UI — E2E coverage is not applicable. |
 
 ## Recommendations
 
 **Critical** (biggest score impact):
-- Add `AGENTS.md` and `CLAUDE.md` to repo root → run `/fe-agent-ready:init` (+20 pts potential)
-- Add required skills (`devstack`, `ui-review`, `code-security`) → run `/fe-agent-ready:init` (+15 pts potential)
-- Onboard to rCore integration (`rcore-integration.yml`) → contact Slash team (+10 pts potential)
+- `AGENTS.md` and `CLAUDE.md` are both missing — run `/fe-agent-ready:init` to set up agent-readiness docs (+20 pts potential)
+- No valid skills exist — run `/fe-agent-ready:init` to scaffold `devstack`, `ui-review`, `code-security` skills (+10 pts potential)
+- No rCore integration — onboard to Slash PR Reviewer to enable automated agentic PR reviews (+10 pts potential)
 
 **High:**
-- Add `ai_pr_reviewer_config.toml` with custom guidelines → onboard to Slash PR Reviewer (+5 pts)
-- Add UT coverage reporting (configure coverage flags in `npm test`, add SonarQube or Codecov) (+10 pts potential)
+- No UT coverage tooling — add `nyc` or `c8` to get quantified coverage; if coverage is >50%, that's another +5 pts
+- No navigation/architecture guidance in any context files — run `/fe-agent-ready:init` (+5 pts potential)
 
 **Medium:**
-- Add navigation/architecture guidelines in `AGENTS.md` (+5 pts)
+- Add `ai_pr_reviewer_config.toml` with custom guidelines for the IFSC library domain (+5 pts potential)
 
-> Note: `razorpay/ifsc` is a multi-language library (Node.js, PHP, Ruby, Go) for IFSC code validation — not a traditional frontend app. The Blade coverage and E2E coverage checks are not directly applicable. Focus should be on Context and Agentic Reviews pillars.
+> _Note: `razorpay/ifsc` is a multi-language IFSC validation library (Node.js, Ruby, PHP, Go) — not a traditional frontend SPA. Blade Coverage and E2E Coverage are not applicable. The biggest wins are on the Context pillar (AGENTS.md, skills)._
