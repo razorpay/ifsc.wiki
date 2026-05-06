@@ -10,7 +10,7 @@ _Last scored: 2026-05-06_
 |------------------|-------|----------|----------|---------------|
 | Context          | 0     | /40      | 0.0%     | Not Ready     |
 | Codebase Quality | 0     | /40      | 0.0%     | Not Ready     |
-| Testing          | 5     | /40      | 12.5%    | Needs Work    |
+| Testing          | 5     | /40      | 12.5%    | Not Ready    |
 | **Aggregate**    | **5** | **/120** | **4.2%** | **Not Ready** |
 
 ## Sub-criterion Breakdown
